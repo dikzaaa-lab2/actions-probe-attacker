@@ -1,0 +1,8 @@
+name: call-target
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  call-deploy:
+    uses: dikzaaa-lab1/actions-probe-target/.github/workflows/deploy.yml@main
